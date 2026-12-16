@@ -9,28 +9,28 @@
 class Coderhelm < Formula # brand-spelling: allow (Homebrew names the class from the file)
   desc "Runs your CoderHelm tickets on this machine with your own Claude Code"
   homepage "https://coderhelm.com"
-  version "0.1.0"
+  version "0.1.1"
   license "FSL-1.1-ALv2"
 
   on_macos do
     on_arm do
-      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.0/coderhelm-macos-arm64.tar.gz"
-      sha256 "101f4715cb03245c8d9fe2fd09da4fb387de7ed96826c3ac31bd63d4e9cabbd1"
+      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.1/coderhelm-macos-arm64.tar.gz"
+      sha256 "5a0c524ae33d09ddf08d099d260aa42b77f538669376da5c4244c5650fe9b597"
     end
     on_intel do
-      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.0/coderhelm-macos-x86_64.tar.gz"
-      sha256 "7a8714d7f7e80959443310e6827564c6126dc2b407f6102be9b9393be97c4c90"
+      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.1/coderhelm-macos-x86_64.tar.gz"
+      sha256 "0b874ec3822283ecf3b7a6851032014b98c412664e9b0b31f1faad205ba930bf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.0/coderhelm-linux-aarch64.tar.gz"
-      sha256 "b7f2b43826477aff41a62ceb57b5958f59aa357ee98c013b46d9b28157e8a39a"
+      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.1/coderhelm-linux-aarch64.tar.gz"
+      sha256 "11f5b975bd33e16d1fa40584b530b1991d6e240381a2ef81e583807267e831fa"
     end
     on_intel do
-      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.0/coderhelm-linux-x86_64.tar.gz"
-      sha256 "c0722a29cf06cd3ae59eb8f8965719e18210eeaf4b2cc437bab8ea9ac35f00bc"
+      url "https://github.com/CoderHelm/coderhelm-platform/releases/download/runner-v0.1.1/coderhelm-linux-x86_64.tar.gz"
+      sha256 "2cdd8f75e6164885a1c6cf59c7e3c08d18fb95dcc516ce777dd7245d7b24e0d6"
     end
   end
 
